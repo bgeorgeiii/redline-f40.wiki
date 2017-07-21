@@ -1,4 +1,4 @@
-# GM Dealership
+## GM Dealership
 
 | Part Number 	| Part Description                                                                                          	| Qty 	| List Price 	| Internet Price 	| Subtotal 	|
 |-------------	|-----------------------------------------------------------------------------------------------------------	|-----	|------------	|----------------	|----------	|
@@ -21,4 +21,17 @@
 ********NOTE: Your transmission may come with some of the parts listed above. Mine came with the slave cylinder (55565331), but not the cable bracket (55561876) & nuts (11514596) as well as the top mount bracket (13228255). The clutch bolts (11570368) and flywheel bolts (11562103) are not reusable. I'd suggest buying new even if they come with your clutch / flywheel.********
 
 ## Clutch & Flywheel
-You can the OE Sachs bits directly from GM, or you can buy them for a lot cheaper from a particular vendor in the community that sells them direct from their website. I believe I've also seen them for sale on their eBay store as well. Bonus points for Black Friday Sale price!
+You can get the OE Sachs bits directly from GM, or you can buy them for a lot cheaper from a particular vendor in the community that sells them direct from their website. I believe I've also seen them for sale on their eBay store as well. Bonus points for Black Friday Sale price!
+
+## Miscellaneous 
+You'll need some miscellaneous parts to complete the swap. I'll keep a list here:
+* [M12 X 1.75MM X 50MM Bolts, Grade 10.9](https://www.mcmaster.com/mv1500394977/#98093a771/=18l5s52)
+* [M12 X 1.75MM X 40MM Bolts, Grade 10.9](https://www.mcmaster.com/#98093a761/=18l5s0m)
+
+## Reusable Parts
+You'll reuse (or source new) the following parts from the F35 setup. 
+* Clutch Master Cylinder
+* Upper Transmission Mount Bushing
+* Rear Transmission Mount
+* Rear Transmission Mount Bracket
+* Mounting ring from F35 Shift Boot
