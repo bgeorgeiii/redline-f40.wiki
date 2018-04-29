@@ -3,6 +3,10 @@ Welcome to the redline-f40 wiki! This is still a massive work in progress so ple
 ## Parts List
 Currently you can find the list of parts needed [here](https://github.com/bgeorgeiii/redline-f40/wiki/Parts-List).
 
+## Torque Specs
+Flywheel - 39 lb/ft + 25*
+Pressure Plate - 21 lb/ft using Loctite 242
+
 ## Mounts 
 [Latest pricing can be found here](https://github.com/bgeorgeiii/redline-f40/wiki/Mounts)
 
