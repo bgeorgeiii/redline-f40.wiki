@@ -7,6 +7,10 @@ Currently you can find the list of parts needed [here](https://github.com/bgeorg
 - Flywheel - 39 lb/ft + 25*
 - Pressure Plate - 21 lb/ft using Loctite 242
 
+## Fluid
+- 1.7L (1.8Q) spill and fill. 
+- 1.8L (1.9Q) new transmission fill.
+
 ## Mounts 
 [Latest pricing can be found here](https://github.com/bgeorgeiii/redline-f40/wiki/Mounts)
 
